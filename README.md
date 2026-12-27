@@ -11,7 +11,7 @@
 
 Google Chrome 159 を対象にしています。
 
-1. [ZIP をダウンロード](https://github.com/lollipop-onl/cacoo-webmcp-reader/archive/refs/heads/main.zip)して展開する
+1. [ZIP をダウンロード](https://github.com/lollipop-onl/cacoo-webmcp-reader/archive/refs/heads/main.zip) して展開する
 2. `chrome://flags/#enable-webmcp-testing` を有効にして、Chrome を再起動する
 3. `chrome://extensions` でデベロッパーモードをオンにし、「パッケージ化されていない拡張機能を読み込む」で展開したディレクトリを選ぶ
 4. Cacoo の図を開く（開いていた場合は再読み込みする）
